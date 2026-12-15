@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pypdf
+python-docx
+faiss-cpu
+numpy
+python-multipart
+email-validator
+requests
